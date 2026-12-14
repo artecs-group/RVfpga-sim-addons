@@ -17,11 +17,14 @@ used in the Computer Organization course).
 
 + [Theory slides](Topic2/Theory.pdf)
 + [In-class exercises](Topic2/Exercises/README.md)
-+ [Additional exercises](Topic2/AdditionalExercises/README.md)
++ [Additional exercises]()
 + [Lab 1](): The RISC-V ISA.
 
 ### Topic 3: Processor Microarchitecture and Performance
 
++ [Theory slides](Topic3/Theory.pdf)
++ [In-class exercises]()
++ [Additional exercises]()
 + [Lab 2](): The Ripes core and the VeeR EH1 core.
 + [Lab 3](): Performance counters on the VeeR EH1 core.
 + [Lab 4](): Execution of basic instructions and adding new instructions on the VeeR EH1 core.
