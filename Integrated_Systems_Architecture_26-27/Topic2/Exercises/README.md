@@ -13,10 +13,10 @@ Try to solve the exercises before revealing their solutions.
 | Block | Contents | Slides |
 | --- | --- | --- |
 | [Block 1](Block01.md) | RISC-V Architecture, Memory Model, Registers and Addressing Modes | 1-9 |
-| [Block 2](Block02.md) | Arithmetic, Multiplication and Division Instructions | 10-12 |
-| [Block 3](Block03.md) | Logical and Shift Instructions | 13-14 |
-| [Block 4](Block04.md) | Data Transfer Instructions | 15 |
-| [Block 5](Block05.md) | Conditional Branches and Function Calls | 16-17 |
+| Block 2 | Arithmetic, Multiplication and Division Instructions | 10-12 |
+| Block 3 | Logical and Shift Instructions | 13-14 |
+| Block 4 | Data Transfer Instructions | 15 |
+| Block 5 | Conditional Branches and Function Calls | 16-17 |
 | Block 6 | LUI, AUIPC and RISC-V Extensions | 18-20 |
 
 ## Part II: Assembly Programming
