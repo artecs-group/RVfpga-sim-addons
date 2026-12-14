@@ -16,8 +16,8 @@ used in the Computer Organization course).
 ### Topic 2: RISC-V Instruction Set Architecture (ISA)
 
 + [Theory slides](Topic2/Theory.pdf)
-+ [In-class exercises](Topic2/Exercises.md)
-+ [Additional exercises](Topic2/Problems.md)
++ [In-class exercises](Topic2/Exercises/README.md)
++ [Additional exercises](Topic2/AdditionalExercises/README.md)
 + [Lab 1](): The RISC-V ISA.
 
 ### Topic 3: Processor Microarchitecture and Performance
