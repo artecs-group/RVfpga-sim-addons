@@ -11,7 +11,7 @@ used in the Computer Organization course).
 
 ### Topic 1: RISC-V Instruction Set Architecture (ISA)
 
-+ [Theory slides](Topic2/Theory.pdf)
++ [Theory slides](Topic1/Theory.pdf)
 + [In-class exercises](Topic2/Exercises/README.md)
 + [Additional exercises]()
 + [Lab 0](): Installation and Introduction.
@@ -19,7 +19,7 @@ used in the Computer Organization course).
 
 ### Topic 2: Processor Microarchitecture and Performance
 
-+ [Theory slides](Topic3/Theory.pdf)
++ [Theory slides](Topic2/Theory.pdf)
 + [In-class exercises]()
 + [Additional exercises]()
 + [Lab 2](): The Ripes core and the VeeR EH1 core.
