@@ -9,18 +9,15 @@ used in the Computer Organization course).
 
 ## Course Contents
 
-### Topic 1: Introduction
-
-+ [Lab 0](): Installation and Introduction.
-
-### Topic 2: RISC-V Instruction Set Architecture (ISA)
+### Topic 1: RISC-V Instruction Set Architecture (ISA)
 
 + [Theory slides](Topic2/Theory.pdf)
 + [In-class exercises](Topic2/Exercises/README.md)
 + [Additional exercises]()
++ [Lab 0](): Installation and Introduction.
 + [Lab 1](): The RISC-V ISA.
 
-### Topic 3: Processor Microarchitecture and Performance
+### Topic 2: Processor Microarchitecture and Performance
 
 + [Theory slides](Topic3/Theory.pdf)
 + [In-class exercises]()
@@ -29,19 +26,19 @@ used in the Computer Organization course).
 + [Lab 3](): Performance counters on the VeeR EH1 core.
 + [Lab 4](): Execution of basic instructions and adding new instructions on the VeeR EH1 core.
 
-### Topic 4: Memory Hierarchy and Cache Memory
+### Topic 3: Memory Hierarchy and Cache Memory
 
 + [Lab 5](): The Memory Hierarchy in Ripes.
 + [Lab 6](): Benchmark execution and the Memory Hierarchy in VeeR EH1.
 
-### Topic 5: Virtual Memory
+### Topic 4: Virtual Memory
 
-### Topic 6: Input/Output (I/O) and SoC Architecture
+### Topic 5: Input/Output (I/O) and SoC Architecture
 
 + [Lab 7](): High-level Input/Output on the RVfpga SoC.
 + [Lab 8](): Low-level Input/Output on the RVfpga SoC.
 
-### Topic 7: Real-Time Operating Systems (RTOS)
+### Topic 6: Real-Time Operating Systems (RTOS)
 
 + [Lab 9](): Running Zephyr on VeeRwolf.
 
