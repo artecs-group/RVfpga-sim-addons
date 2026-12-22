@@ -12,7 +12,7 @@ used in the Computer Organization course).
 ### Topic 1: RISC-V Instruction Set Architecture (ISA)
 
 + [Theory slides](Topic1/Theory.pdf)
-+ [In-class exercises](Topic2/Exercises/README.md)
++ [In-class exercises](Topic1/Exercises/README.md)
 + [Additional exercises]()
 + [Lab 0](): Installation and Introduction.
 + [Lab 1](): The RISC-V ISA.
