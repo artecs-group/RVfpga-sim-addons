@@ -50,43 +50,7 @@ A `subi` instruction is not necessary because subtracting an immediate value can
 
 ---
 
-## Exercise 2.2: Multiplication Instructions
-
-Consider the following initial register values in an RV32IM processor:
-
-| Register | Value |
-| --- | --- |
-| `t0` | `0xFFFFFFFE` |
-| `t1` | `0x00000003` |
-
-Determine the value written into each destination register after executing the following sequence of instructions, both in decimal (signed interpretation) and hexadecimal:
-
-```asm
-mul t2, t0, t1
-mul t3, t0, t0
-mul t4, t2, t3
-```
-
-How many bits of the full multiplication result are stored in the destination register?
-
-<details>
-<summary>Show solution</summary>
-
-Register `t0` represents -2 and register `t1` represents 3 when interpreted as signed integers.
-
-| Destination register | Operation | Decimal result | Hexadecimal result |
-| --- | --- | --- | --- |
-| `t2` | -2 × 3 | -6 | `0xFFFFFFFA` |
-| `t3` | -2 × (-2) | 4 | `0x00000004` |
-| `t4` | -6 × 4 | -24 | `0xFFFFFFE8` |
-
-Although multiplying two 32-bit operands produces a 64-bit result, the `mul` instruction stores only the least significant 32 bits in the destination register.
-
-</details>
-
----
-
-## Exercise 2.3: Division and Remainder Instructions
+## Exercise 2.2: Multiplication and Division Instructions
 
 Consider the following initial register values in an RV32IM processor:
 
@@ -98,11 +62,12 @@ Consider the following initial register values in an RV32IM processor:
 Determine the value written into each destination register, both in decimal (signed interpretation) and hexadecimal:
 
 ```asm
-div t2, t0, t1
-rem t3, t0, t1
-div t4, t1, t0
-rem t5, t1, t0
+mul t2, t0, t1
+div t3, t0, t1
+rem t4, t0, t1
 ```
+
+How many bits of the full multiplication result are stored in the destination register?
 
 <details>
 <summary>Show solution</summary>
@@ -111,19 +76,19 @@ Register `t0` represents -7 and register `t1` represents 4 when interpreted as s
 
 | Instruction | Operation | Decimal result | Hexadecimal result |
 | --- | --- | --- | --- |
+| `mul` | -7 × 4 | -28 | `0xFFFFFFE4` |
 | `div` | -7 / 4 | -1 | `0xFFFFFFFF` |
 | `rem` | -7 % 4 | -3 | `0xFFFFFFFD` |
-| `div` | 4 / (-7) | 0 | `0x00000000` |
-| `rem` | 4 % (-7) | 4 | `0x00000004` |
+
+Although multiplying two 32-bit operands produces a 64-bit result, the `mul` instruction stores only the least significant 32 bits in the destination register.
 
 Signed integer division truncates the quotient towards zero.
 
-In both cases, the following relationship holds:
+The following relationship holds:
 
 Dividend = Quotient × Divisor + Remainder
 
-- -7 = (-1) × 4 + (-3).
-- 4 = 0 × (-7) + 4.
+-7 = (-1) × 4 + (-3)
 
 </details>
 
