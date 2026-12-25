@@ -13,7 +13,7 @@ used in the Computer Organization course).
 
 + [Theory slides](Topic1/Theory.pdf)
 + [In-class exercises](Topic1/Exercises/README.md)
-+ [Additional exercises]()
++ [Additional exercises](https://www.fdi.ucm.es/profesor/mendias/FC2/FC2.html)
 + [Lab 0](): Installation and Introduction.
 + [Lab 1](): The RISC-V ISA.
 
