@@ -7,6 +7,7 @@ lectures, in-class exercises and ten hands-on labs based on the
 RVfpga infrastructure (some of them are identical to the labs
 used in the Computer Organization course).
 
+
 ## Course Contents
 
 ### Topic 1: RISC-V Instruction Set Architecture (ISA)
@@ -35,17 +36,20 @@ used in the Computer Organization course).
 + [Lab 6](): Benchmark execution and the Memory Hierarchy in VeeR EH1.
 
 ### Topic 4: Virtual Memory
+
 + [Theory slides](Topic4/Theory.pdf)
 + [Exercises](Topic4/Exercises.pdf)
 
 ### Topic 5: Input/Output (I/O) and SoC Architecture
 
++ [Theory slides](Topic5/Theory.pdf)
 + [Lab 7](): High-level Input/Output on the RVfpga SoC.
 + [Lab 8](): Low-level Input/Output on the RVfpga SoC.
 
 ### Topic 6: Real-Time Operating Systems (RTOS)
 
 + [Lab 9](): Running Zephyr on VeeRwolf.
+
 
 ## Hardware and Simulation Tools
 
