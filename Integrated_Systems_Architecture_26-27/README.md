@@ -29,7 +29,7 @@ used in the Computer Organization course).
 ### Topic 3: Memory Hierarchy and Cache Memory
 
 + [Theory slides](Topic3/Tema3_Teoria.pdf)
-+ [Short in-class exercises]()
++ [Short in-class exercises](Topic3/Exercises_final.pdf)
 + [Exercises]()
 + [Lab 5](): The Memory Hierarchy in Ripes.
 + [Lab 6](): Benchmark execution and the Memory Hierarchy in VeeR EH1.
