@@ -28,7 +28,7 @@ used in the Computer Organization course).
 
 ### Topic 3: Memory Hierarchy and Cache Memory
 
-+ [Theory slides](Topic3/Theory.pdf)
++ [Theory slides](Topic3/Tema3_Teoria.pdf)
 + [Short in-class exercises]()
 + [Exercises]()
 + [Lab 5](): The Memory Hierarchy in Ripes.
