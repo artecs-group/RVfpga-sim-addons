@@ -35,6 +35,8 @@ used in the Computer Organization course).
 + [Lab 6](): Benchmark execution and the Memory Hierarchy in VeeR EH1.
 
 ### Topic 4: Virtual Memory
++ [Theory slides](Topic4/Theory.pdf)
++ [Exercises](Topic4/Exercises.pdf)
 
 ### Topic 5: Input/Output (I/O) and SoC Architecture
 
