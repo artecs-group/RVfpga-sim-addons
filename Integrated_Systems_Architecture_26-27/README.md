@@ -21,7 +21,7 @@ used in the Computer Organization course).
 
 + [Theory slides](Topic2/Theory.pdf)
 + [Short in-class exercises]()
-+ [Exercises]()
++ [Exercises](Topic2/Exercises_final.pdf)
 + [Lab 2](): The Ripes core and the VeeR EH1 core.
 + [Lab 3](): Performance counters on the VeeR EH1 core.
 + [Lab 4](): Execution of basic instructions and adding new instructions on the VeeR EH1 core.
@@ -29,7 +29,7 @@ used in the Computer Organization course).
 ### Topic 3: Memory Hierarchy and Cache Memory
 
 + [Theory slides](Topic3/Tema3_Teoria.pdf)
-+ [Short in-class exercises](Topic3/Exercises_final.pdf)
++ [Short in-class exercises]()
 + [Exercises]()
 + [Lab 5](): The Memory Hierarchy in Ripes.
 + [Lab 6](): Benchmark execution and the Memory Hierarchy in VeeR EH1.
