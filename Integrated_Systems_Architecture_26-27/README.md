@@ -12,16 +12,16 @@ used in the Computer Organization course).
 ### Topic 1: RISC-V Instruction Set Architecture (ISA)
 
 + [Theory slides](Topic1/Theory.pdf)
-+ [In-class exercises](Topic1/Exercises/README.md)
-+ [Additional exercises](https://www.fdi.ucm.es/profesor/mendias/FC2/FC2.html)
++ [Short in-class exercises](Topic1/Exercises/README.md)
++ [Exercises](https://www.fdi.ucm.es/profesor/mendias/FC2/FC2.html)
 + [Lab 0](): Installation and Introduction.
 + [Lab 1](): The RISC-V ISA.
 
 ### Topic 2: Processor Microarchitecture and Performance
 
 + [Theory slides](Topic2/Theory.pdf)
-+ [In-class exercises]()
-+ [Additional exercises]()
++ [Short in-class exercises]()
++ [Exercises]()
 + [Lab 2](): The Ripes core and the VeeR EH1 core.
 + [Lab 3](): Performance counters on the VeeR EH1 core.
 + [Lab 4](): Execution of basic instructions and adding new instructions on the VeeR EH1 core.
