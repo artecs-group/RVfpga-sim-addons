@@ -22,16 +22,16 @@ Try to solve the exercises before revealing their solutions.
 
 | Block | Contents | Slides |
 | --- | --- | --- |
-| Block 6 | Pseudoinstructions | 31-40 |
-| Block 7 | Programming Structures: Conditionals and Loops | 41-45 |
-| Block 8 | Functions | 46-54 |
+| [Block 6](Block06.md) | Pseudoinstructions | 31-40 |
+| [Block 7](Block07.md) | Programming Structures: Conditionals and Loops | 41-45 |
+| [Block 8](Block08.md) | Functions | 46-54 |
 
 ## Part III: Instruction Encoding
 
 | Block | Contents | Slides |
 | --- | --- | --- |
-| Block 9 | R-Type and I-Type Instructions | 55-59 |
-| Block 10 | S-Type, B-Type, U-Type and J-Type Instructions | 60-70 |
+| [Block 9](Block09.md) | R-Type and I-Type Instructions | 55-59 |
+| [Block 10](Block10.md) | S-Type, B-Type, U-Type and J-Type Instructions | 60-70 |
 
 ---
 
