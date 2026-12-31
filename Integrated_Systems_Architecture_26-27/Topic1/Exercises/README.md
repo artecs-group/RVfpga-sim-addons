@@ -22,18 +22,16 @@ Try to solve the exercises before revealing their solutions.
 
 | Block | Contents | Slides |
 | --- | --- | --- |
-| Block 6 | Sections, Labels and Directives | 21-30 |
-| Block 7 | Pseudoinstructions | 31-40 |
-| Block 8 | Programming Structures: Conditionals and Loops | 41-45 |
-| Block 9 | Functions: Arguments, Calls and Returns | 46-49 |
-| Block 10 | Register Conventions, Stack Management and Nested Functions | 50-54 |
+| Block 6 | Pseudoinstructions | 31-40 |
+| Block 7 | Programming Structures: Conditionals and Loops | 41-45 |
+| Block 8 | Functions | 46-54 |
 
 ## Part III: Instruction Encoding
 
 | Block | Contents | Slides |
 | --- | --- | --- |
-| Block 11 | R-Type and I-Type Instructions | 55-59 |
-| Block 12 | S-Type, B-Type, U-Type and J-Type Instructions | 60-70 |
+| Block 9 | R-Type and I-Type Instructions | 55-59 |
+| Block 10 | S-Type, B-Type, U-Type and J-Type Instructions | 60-70 |
 
 ---
 
