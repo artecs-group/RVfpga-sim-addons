@@ -16,7 +16,7 @@ Try to solve the exercises before revealing their solutions.
 | [Block 2](Block02.md) | Arithmetic, Multiplication and Division Instructions | 10-12 |
 | [Block 3](Block03.md) | Logical and Shift Instructions | 13-14 |
 | [Block 4](Block04.md) | Data Transfer Instructions | 15 |
-| Block 5 | Conditional Branches and Function Calls | 16-17 |
+| [Block 5](Block05.md) | Conditional Branches and Function Calls | 16-17 |
 
 ## Part II: Assembly Programming
 
