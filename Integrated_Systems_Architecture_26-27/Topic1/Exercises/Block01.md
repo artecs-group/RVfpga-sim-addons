@@ -2,7 +2,7 @@
 
 **Theory slides:** 1-9
 
-**Estimated time:** 10 minutes
+**Estimated time:** 10-15 minutes
 
 [Back to Exercise Index](README.md)
 
@@ -48,6 +48,7 @@ The following data items are stored consecutively in memory, starting at address
 1. Determine the starting address of each data item.
 2. Show the contents of memory using little-endian byte ordering.
 3. How many bytes are left unused between the data items due to alignment?
+4. Would it be possible to store another halfword immediately after C without introducing additional padding bytes? What about another word?
 
 <details>
 <summary>Show solution</summary>
@@ -75,13 +76,18 @@ Three bytes are left unused due to alignment.
 
 In a little-endian system, the least significant byte of a word or halfword is stored at the lowest address.
 
+The next available address is `0x100A`.
+
+- A halfword can be stored at `0x100A`, since this address is a multiple of 2.
+- If a word is stored instead, it must start at `0x100C`, leaving two additional unused bytes.
+
 </details>
 
 ---
 
 ## Exercise 1.3: Registers and Addressing Modes
 
-Consider the following register values:
+Consider the following initial register values:
 
 | Register | Value |
 | --- | --- |
@@ -89,31 +95,55 @@ Consider the following register values:
 | `t1` | `20` (decimal) |
 | `PC` | `0x2000` |
 
-Determine the operand value or effective address in each of the following independent cases:
+Consider the following RISC-V instructions independently:
 
-1. Immediate addressing with an immediate value of 10.
-2. Register direct addressing using `t1`.
-3. Base-register relative addressing using `t0` and a displacement of +8 bytes.
-4. PC-relative addressing with a displacement of -4 bytes.
+```asm
+addi t2, t1, 10
+add  t2, t0, t1
+lw   t2, 8(t0)
+bne  t1, zero, loop
+```
+
+Assume that the label `loop` corresponds to address `0x1FFC` and that the branch instruction is located at address `0x2000`.
+
+1. Identify the addressing modes used by the source operands of each instruction.
+2. What are the values of the source operands of the first two instructions?
+3. What memory address is accessed by the `lw` instruction?
+4. What is the PC-relative displacement of the branch instruction?
 
 Additionally, answer the following questions:
 
-5. What happens if an instruction attempts to write a value into register `x0`?
-6. What is the value of the PC after executing three consecutive 32-bit instructions that do not modify the normal control flow?
+5. What are the register numbers corresponding to the aliases `zero`, `t0` and `t1`?
+6. What happens if an instruction attempts to write a value into register `x0`?
+7. Starting at address `0x2000`, what is the value of the PC after executing three consecutive 32-bit instructions that do not modify the normal control flow?
 
 <details>
 <summary>Show solution</summary>
 
-| Case | Value or address |
+| Instruction | Addressing modes | Operand values or address |
+| --- | --- | --- |
+| `addi t2, t1, 10` | Register direct and immediate | 20 and 10 |
+| `add t2, t0, t1` | Register direct | `0x1000` and 20 |
+| `lw t2, 8(t0)` | Base-register relative | `0x1000 + 8 = 0x1008` |
+| `bne t1, zero, loop` | Register direct and PC-relative | 20, 0 and target address `0x1FFC` |
+
+The effective address of the memory operand in the `lw` instruction is `0x1008`. The value loaded into `t2` depends on the contents of memory at that address.
+
+The PC-relative displacement of the branch instruction is:
+
+`0x1FFC - 0x2000 = -4 bytes`
+
+The register aliases correspond to:
+
+| Alias | Register |
 | --- | --- |
-| 1. Immediate | 10 |
-| 2. Register direct | 20 |
-| 3. Base-register relative | `0x1000 + 8 = 0x1008` |
-| 4. PC-relative | `0x2000 - 4 = 0x1FFC` |
+| `zero` | `x0` |
+| `t0` | `x5` |
+| `t1` | `x6` |
 
-5. Register `x0` (also known as `zero`) always contains zero. Writing to it has no effect.
+Register `x0` always contains zero. Writing to it has no effect.
 
-6. The PC evolves as follows:
+The PC evolves as follows:
 
 | State | PC |
 | --- | --- |
