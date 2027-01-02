@@ -10,7 +10,7 @@ This is a fourth-year course in the Electronics and Communication Engineering de
 + [Short in-class exercises](Topic1/Exercises/README.md)
 + [Exercises](https://www.fdi.ucm.es/profesor/mendias/FC2/FC2.html)
 + [Lab 0](Topic1/Lab0/README.md): Environment Setup.
-+ [Lab 1](): The RISC-V ISA.
++ [Lab 1](Topic1/Lab1/README.md): The RISC-V ISA.
 
 ### Topic 2: Processor Microarchitecture and Performance
 
