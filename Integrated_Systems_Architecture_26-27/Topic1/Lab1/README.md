@@ -25,7 +25,7 @@ The Ubuntu 24.04 virtual machine provided in Lab 0 already includes Ripes and th
 Open a terminal and execute:
 
 ```bash
-cd ~/RVfpgaRipes_Sources/Ripes
+cd ~/RVfpgaRipesSources/Ripes
 ./Ripes-v2.2.6-linux-x86_64.AppImage
 ```
 
@@ -113,12 +113,12 @@ Ripes can also compile and execute C programs using an external RISC-V GCC toolc
 
    In the supplied virtual machine, first open Edit → Settings → Compiler in Ripes and check whether the compiler is already configured and recognized. If it is, you can continue directly to step 2.
 
-   If the toolchain is not available in your native Ubuntu installation, download the archive `riscv64-unknown-elf-gcc-8.3.0-2020.04.1-x86_64-linux-ubuntu14.tar.gz` from the [SiFive toolchain release page](https://github.com/sifive/freedom-tools/releases/tag/v2020.04.0-Toolchain.Only). Copy it to `~/RVfpgaRipes_Sources/Ripes/` and extract it there.
+   If the toolchain is not available in your native Ubuntu installation, download the archive `riscv64-unknown-elf-gcc-8.3.0-2020.04.1-x86_64-linux-ubuntu14.tar.gz` from the [SiFive toolchain release page](https://github.com/sifive/freedom-tools/releases/tag/v2020.04.0-Toolchain.Only). Copy it to `~/RVfpgaRipesSources/Ripes/` and extract it there.
 
    In Edit → Settings → Compiler, use Browse to select the compiler executable. Assuming that the extracted toolchain is located in the Ripes directory, its path in the virtual machine is:
 
    ```
-   /home/rvfpga/RVfpgaRipes_Sources/Ripes/riscv64-unknown-elf-gcc-8.3.0-2020.04.1-x86_64-linux-ubuntu14/bin/riscv64-unknown-elf-gcc
+   /home/rvfpga/RVfpgaRipesSources/Ripes/riscv64-unknown-elf-gcc-8.3.0-2020.04.1-x86_64-linux-ubuntu14/bin/riscv64-unknown-elf-gcc
    ```
 
    On native Ubuntu, adapt the path to your own home directory and the actual location of the extracted toolchain.
